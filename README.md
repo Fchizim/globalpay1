@@ -1,20 +1,22 @@
-<<<<<<< HEAD
-# untitle1
-=======
-# globalpay1
->>>>>>> c30d5f6 (initial commit)
+# GlobalPay – Fintech Application
 
-A new Flutter project.
+GlobalPay is a fintech application I have been developing with Flutter and Dart. The idea is to bring essential digital financial services and marketplace features together in one application.
 
-## Getting Started
+### Key Features
+- Money transfer functionality for sending and receiving money.
+- VTU services for airtime and data.
+- Marketplace functionality for buying and selling.
+- Cross-platform application development.
 
-This project is a starting point for a Flutter application.
+### Technologies
+- Flutter
+- Dart
+- Firebase
+- API integrations
 
-A few resources to get you started if this is your first Flutter project:
+### About the Developer
+Developed by Gold Emmanuel (Gold363).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+I have been actively involved in the development of this project, working on its application structure, features and overall user experience.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Project Status:** Under development. Financial services are subject to applicable regulatory approvals and licensed-provider arrangements.
